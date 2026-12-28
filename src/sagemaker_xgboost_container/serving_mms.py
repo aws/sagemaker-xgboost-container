@@ -145,7 +145,7 @@ def start_mxnet_model_server():
         logging.info("Starting MXNet server in algorithm mode.")
         _start_model_server(is_multi_model, ALGO_HANDLER_SERVICE)
     else:
-        logging.info("Staring MXNet Model Server with user module.")
+        logging.info("Starting MXNet Model Server with user module.")
         # Install user module from s3 to import
         modules.import_module(serving_env.module_dir, serving_env.module_name)
         _start_model_server(is_multi_model, USER_HANDLER_SERVICE)

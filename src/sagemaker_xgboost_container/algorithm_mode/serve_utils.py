@@ -71,7 +71,7 @@ PREDICTED_SCORE = "predicted_score"
 TOP_LEVEL_OUT_KEY = "predictions"
 SCORE_OUT_KEY = "score"
 
-# all supported selecable content keys
+# all supported selectable content keys
 ALL_VALID_SELECT_KEYS = [PREDICTED_LABEL, LABELS, PROBABILITY, PROBABILITIES, RAW_SCORE, RAW_SCORES, PREDICTED_SCORE]
 
 # mapping of xgboost objective functions to valid selectable inference content

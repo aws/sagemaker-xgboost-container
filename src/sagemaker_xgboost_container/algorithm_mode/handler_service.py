@@ -73,7 +73,7 @@ class HandlerService(DefaultHandlerService):
             return dtest, content_type
 
         def default_predict_fn(self, data, model):
-            """A default predict_fn for XGBooost Framework. Calls a model on data deserialized in input_fn.
+            """A default predict_fn for XGBoost Framework. Calls a model on data deserialized in input_fn.
             Args:
                 data: input data (DMatrix) for prediction deserialized by input_fn and data content type
                 model: XGBoost model loaded in memory by model_fn, and xgboost model format

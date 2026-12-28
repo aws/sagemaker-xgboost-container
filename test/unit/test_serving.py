@@ -80,7 +80,7 @@ def test_output_fn_csv(np_array):
     response = serving.default_output_fn(np_array, content_types.CSV)
 
     assert response.get_data(as_text=True) == "1.0,1.0\n1.0,1.0\n"
-    # TODO This is a workaround to get the test passsing.
+    # TODO This is a workaround to get the test passing.
     # Not sure if it is related to executing tests on Mac in specific virtual environment,
     # but the content type in response is: 'text/csv; charset=utf-8' instead of the expected: text/csv
     assert content_types.CSV in response.content_type
