@@ -89,7 +89,7 @@ def default_input_fn(input_data, content_type):
 
 
 def default_predict_fn(input_data, model):
-    """A default predict_fn for XGBooost Framework. Calls a model on data deserialized in input_fn.
+    """A default predict_fn for XGBoost Framework. Calls a model on data deserialized in input_fn.
     Args:
         input_data: input data (Numpy array) for prediction deserialized by input_fn
         model: XGBoost model loaded in memory by model_fn

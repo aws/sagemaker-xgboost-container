@@ -93,7 +93,7 @@ class PrintCheckpoint(xgb.callback.TrainingCallback):
     show_stdv : bool, optional
     Whether show stdv if provided
     start_iteration: int, optioonal
-    Used for offsetting the iteratoin number that appears at the beginning of each evaluation result in the logs.
+    Used for offsetting the iteration number that appears at the beginning of each evaluation result in the logs.
     """
 
     def __init__(self, end_iteration, iteration=0, rank=0, period=1, show_stdv=True, start_iteration=0):

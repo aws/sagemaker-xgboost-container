@@ -127,7 +127,7 @@ def json_to_jsonlines(json_data):
 
 def decode(obj, content_type):
     # type: (np.array or Iterable or int or float, str) -> xgb.DMatrix
-    """Decode an object ton a one of the default content types to a DMatrix object.
+    """Decode an object of one of the default content types to a DMatrix object.
     Args:
         obj (object): to be decoded.
         content_type (str): content type to be used.
